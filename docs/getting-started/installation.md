@@ -45,35 +45,13 @@ After installing Git AST, you need to configure each repository where you want t
 
 ### Basic Setup
 
-1. **Create `.gitattributes` file** in your repository root:
-   ```
-   # Configure Git AST for specific file types
-   *.rs filter=git-ast-rust
-   *.js filter=git-ast-javascript
-   # Add more file types as needed
-   ```
-
-2. **Configure Git filters:**
-   ```bash
-   # For Rust files
-   git config --local filter.git-ast-rust.clean "git-ast clean --lang=rust"
-   git config --local filter.git-ast-rust.smudge "git-ast smudge --lang=rust"
-   git config --local filter.git-ast-rust.required true
-   
-   # For JavaScript files
-   git config --local filter.git-ast-javascript.clean "git-ast clean --lang=javascript"
-   git config --local filter.git-ast-javascript.smudge "git-ast smudge --lang=javascript"
-   git config --local filter.git-ast-javascript.required true
-   ```
-
-### Performance Optimization (Recommended)
-
-For better performance, use Git's filter process protocol:
+In the repository, run:
 
 ```bash
-git config --local filter.git-ast-rust.process "git-ast filter-process --lang=rust"
-git config --local filter.git-ast-javascript.process "git-ast filter-process --lang=javascript"
+git-ast setup
 ```
+
+This registers the filter in the repository's Git config and adds the supported file types to `.gitattributes`.
 
 ## Verifying Installation
 
