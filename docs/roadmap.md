@@ -1,13 +1,13 @@
 # Roadmap
 
-> **Status:** design stage. Phases below are intent, not delivered work. See the
-> [README](../README.md#project-status) for current reality.
+> **Status:** works for JSON and part of Rust. The phases below are the original
+> plan. See the [README](../README.md#project-status) for what is built.
 
 The roadmap reflects the staging in
 [`planning/strategy-memo.md`](./planning/strategy-memo.md) and the MVP boundaries
 in [`planning/scope.md`](./planning/scope.md).
 
-## Phase 0 — Skeleton (current)
+## Phase 0 — Skeleton (done)
 
 - Subcommand entry point (`filter-process`, `diff-driver`, `merge-driver`) that
   compiles and runs with placeholder logic.
