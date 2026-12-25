@@ -2,7 +2,7 @@
 name = "git-ast"
 version = "0.1.0"
 edition = "2021"
-description = "Language-aware Git: AST-based diffs and merges instead of line-based (design-stage)."
+description = "Language-aware Git: AST-based diffs and merges instead of line-based."
 license = "MIT"
 repository = "https://github.com/bounded-systems/git-ast"
 
