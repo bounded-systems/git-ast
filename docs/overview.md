@@ -1,6 +1,6 @@
 # Project Overview
 
-> **Status:** works for JSON and part of Rust. See the repository [README](../README.md#project-status)
+> **Status:** works for JSON, part of Rust, and HTML tags and attributes. See the repository [README](../README.md#project-status)
 > for what is and isn't implemented.
 
 ## Goal

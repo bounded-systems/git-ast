@@ -1,6 +1,6 @@
 # Roadmap
 
-> **Status:** works for JSON and part of Rust. The phases below are the original
+> **Status:** works for JSON, part of Rust, and HTML tags and attributes. The phases below are the original
 > plan. See the [README](../README.md#project-status) for what is built.
 
 The roadmap reflects the staging in
