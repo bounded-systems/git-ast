@@ -80,16 +80,16 @@ Standard Git diff commands (`git diff`, `git show`, etc.) will work as usual. Th
 
 ### Can I disable Git AST temporarily?
 
-Yes, you can temporarily disable Git AST by setting the filter's `enabled` property to `false`:
+Yes. Remove the filter from the repository's Git configuration:
 
 ```bash
-git config --local filter.git-ast-rust.enabled false
+git config --local --remove-section filter.git-ast
 ```
 
 Remember to re-enable it afterward:
 
 ```bash
-git config --local filter.git-ast-rust.enabled true
+git-ast setup
 ```
 
 ## Performance Questions

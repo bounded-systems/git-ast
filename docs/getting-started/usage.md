@@ -86,19 +86,7 @@ With Git AST, you'll notice:
 
 ### Adding a New File Type
 
-To start using Git AST with a new file type:
-
-1. Update `.gitattributes`:
-   ```
-   *.py filter=git-ast-python
-   ```
-
-2. Configure Git:
-   ```bash
-   git config --local filter.git-ast-python.clean "git-ast clean --lang=python"
-   git config --local filter.git-ast-python.smudge "git-ast smudge --lang=python"
-   git config --local filter.git-ast-python.required true
-   ```
+A new file type needs support in the code; there is no setting for it. `git-ast setup` configures the types the program supports.
 
 ### Working with Team Members Without Git AST
 
@@ -113,19 +101,12 @@ Best practice is for all team members to install Git AST when working on a repos
 If you need to temporarily disable Git AST:
 
 ```bash
-# Disable for a specific operation
-GIT_CONFIG_COUNT=1 \
-GIT_CONFIG_KEY_0=filter.git-ast-rust.enabled \
-GIT_CONFIG_VALUE_0=false \
-git checkout main
-
-# Or globally disable
-git config --local filter.git-ast-rust.enabled false
+git config --local --remove-section filter.git-ast
 ```
 
 Remember to re-enable it afterward:
 ```bash
-git config --local filter.git-ast-rust.enabled true
+git-ast setup
 ```
 
 ## Troubleshooting

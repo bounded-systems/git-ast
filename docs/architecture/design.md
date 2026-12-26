@@ -85,17 +85,13 @@ Git AST is configured through standard Git mechanisms:
 1. **`.gitattributes`:** Specifies which files use the clean/smudge filters
 2. **`git config`:** Configures the filter commands and their behavior
 
-Example `.gitattributes`:
-```
-*.rs filter=git-ast-rust
-*.js filter=git-ast-javascript
+`git-ast setup` writes both for the current repository:
+
+```sh
+git-ast setup
 ```
 
-Example filter configuration:
-```sh
-git config --local filter.git-ast-rust.clean "git-ast clean --lang=rust"
-git config --local filter.git-ast-rust.smudge "git-ast smudge --lang=rust"
-```
+It adds a line to `.gitattributes` for each supported file type, such as `*.rs filter=git-ast`, and sets the long-running filter (`filter.git-ast.process`) with the diff and merge drivers in the local Git configuration.
 
 ### Tool Ecosystem Integration
 

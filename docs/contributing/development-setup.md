@@ -182,12 +182,8 @@ For developing and testing Git AST with real repositories:
 
 2. Configure Git AST in the test repository:
    ```bash
-   # Create .gitattributes
-   echo "*.rs filter=git-ast-rust" > .gitattributes
-   
-   # Configure Git to use your development version
-   git config --local filter.git-ast-rust.clean "/path/to/your/git-ast/target/debug/git-ast clean --lang=rust"
-   git config --local filter.git-ast-rust.smudge "/path/to/your/git-ast/target/debug/git-ast smudge --lang=rust"
+   # Write .gitattributes and the local Git configuration
+   /path/to/your/git-ast/target/debug/git-ast setup
    ```
 
 ## Troubleshooting
