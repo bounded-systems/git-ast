@@ -52,11 +52,11 @@ For a full documentation overview, see [Documentation Index](./docs/README.md).
 
 ## Project Status
 
-**Working clean/smudge round-trip for two languages — JSON and a Rust subset.**
+**Working clean/smudge round-trip for JSON, a Rust subset, and HTML tags and attributes.**
 The core pipeline is implemented and runs through real Git:
 
-- `git-ast setup` registers the filter in a repository (routes `*.rs` and
-  `*.json`).
+- `git-ast setup` registers the filter in a repository (routes `*.rs`, `*.json`,
+  `*.html` and `*.htm`).
 - On `git add`, the `clean` filter parses the source and stores its
   **canonical** form; on `git checkout`, `smudge` returns it. Reformatting
   therefore never reaches history — two differently-formatted inputs that parse
